@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Movie Discovery App</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="site-header">
+  <h1>Movie Discovery</h1>
+  <div class="header-actions">
+    <label class="theme-toggle">
+      <input id="themeSwitch" type="checkbox" aria-label="Chuyển sang chế độ tối">
+      <span class="slider"></span>
+    </label>
+  </div>
+</header>
+<main class="app-grid">
+  <aside class="sidebar">
+    <div class="sidebar-section">
+      <label for="searchInput" class="label">Tìm kiếm phim</label>
+      <input id="searchInput" type="text" placeholder="Nhập tên phim...">
+    </div>
+    <div class="sidebar-section">
+      <h3 class="label">Lọc theo thể loại</h3>
+      <div id="genreFilters" class="genre-list"></div>
+    </div>
+    <div class="sidebar-section">
+      <button id="clearFilters" class="btn">Xóa bộ lọc</button>
+    </div>
+  </aside>
+  <section>
+    <div id="moviesGrid" class="movies-grid" aria-live="polite"></div>
+  </section>
+</main>
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="modal-overlay" id="modalOverlay"></div>
+  <div class="modal-content">
+    <button id="modalClose" class="modal-close" aria-label="Đóng">&times;</button>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
